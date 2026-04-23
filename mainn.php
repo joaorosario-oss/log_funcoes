@@ -8,15 +8,14 @@ function subtrair ($a,$b){
 return $a-$b;
 
 }
-// commit v4
+// commit v5
 echo "resultado: \n", subtrair (10,5);
 
-
-function multiplicacao ($a,$b){
+function multiplicar($a,$b){
 return $a*$b
 }
 
-echo "23/04/2026 eu aprendi a mexer no Github/Git  =D";
+echo "23/04/2026 eu aprendi a mexer no Github/Git  =D \n";
 
                   
 
